@@ -155,7 +155,7 @@ Observed:
 1 2 0 64 3
 418816 5312 5760 18
 ```
-All checks passed: 418,816 anticommutator basis checks, 5,312 energy shifts, 5,760 exact matrix entry sums, 18 exact rank calculations. All arithmetic exact. The four numbers on the first three lines are M,N,m followed by matrix dimension and level count (five entries per line). Finite experiments supplement, not replace, the general finite proofs. The zero-slack count, r-dependent inequality, and constants above are proved algebraically, not inferred from the sampled matrices.
+All checks passed: 418,816 anticommutator basis checks, 5,312 energy shifts, 5,760 exact matrix entry sums, 18 exact rank calculations. All arithmetic exact. Each of the first three lines lists M,N,m, matrix dimension and level count (five entries per line). Finite experiments supplement, not replace, the general finite proofs. The zero-slack count, r-dependent inequality, and constants above are proved algebraically, not inferred from the sampled matrices.
 
 ## 7. Next obligation
 
