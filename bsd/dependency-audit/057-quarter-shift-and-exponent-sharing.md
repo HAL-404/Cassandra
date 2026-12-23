@@ -36,7 +36,7 @@ Then power is a nonnegative residue representative <=cap_0. With the ring conven
 - if τ_0<0, the coefficient is an integer and also reads 0, whether or not other caps hold.
 There is no assertion of equality in R before quotienting. No narrowing of allowed cap values and no nonnegativity assumption on the other signed exponents is needed.
 
-Explicit circuit: compare each residue to a fixed constant by a prefix comparator scanning high to low (one two-bit gate per position enough, constant comparison bit wired in: update predicate for prefix order; equivalently scan low to high, replacing comparison whenever the new more significant bit differs), then combine with sign/high bit by OR, conjoin d predicates and nonnegative sign, and output each bit of m_0 masked by the final flag. For d<=S+1<=2S and D<=5S, at most dD+2d+1+D<=15S² padded read strings suffice (constant inputs free and repeated reads harmless). This <=σ3 since σ3>=S^8 and S>=2. Direct level 3 is far within source σ800; no changes to actual evaluator bounds.
+Explicit circuit: compare each residue to a fixed constant by scanning low to high (one two-bit gate per position: start with equality allowed, keep the previous comparison if the bits agree, otherwise use the order of the new more significant bits; the constant comparison bit is wired in), then combine with sign/high bit by OR, conjoin d predicates and nonnegative sign, and output each bit of m_0 masked by the final flag. For d<=S+1<=2S and D<=5S, at most dD+2d+1+D<=15S² padded read strings suffice (constant inputs free and repeated reads harmless). This <=σ3 since σ3>=S^8 and S>=2. Direct level 3 is far within source σ800; no changes to actual evaluator bounds.
 
 ## 4. Uniform sum and quarter branch (315–361)
 
