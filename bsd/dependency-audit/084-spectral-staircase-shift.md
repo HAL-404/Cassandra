@@ -7,7 +7,7 @@ Date: 2026-12-25 (Central). Continuation of Audit 083 from main c4e699cd1f85ebb6
 Uploaded On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q.pdf rehashed: 3f159abc3488649cae83cd96397c596d8ed66684a8a33dc85411d2880c05e465. Theorem 1.1 (p. 1) is the universal rank equality claim; introduction invokes arithmetic tensor geometry [66, Theorem 5.8], [67, Theorem 1.3]. This audit verifies a bounded part of the candidate digit dependency, not that rank claim.
 
 **Historical baseline through 2026-12-18, separate from the candidate:**
-- J. Binder, *Haar Measure on Local Fields and the Adelè Ring*, University of Chicago REU 2009, §3.4 Proposition 3.8, p. 8, https://math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Binder.pdf . Checked multiplicative invariance of dx/|x| on nonzero real numbers; on positive reals this is dx/x. The normalization below is explicitly the pushforward of Lebesgue measure under exp.
+- J. Binder, *Tate’s Thesis on Zeta Functions on Number Fields*, University of Chicago REU 2009, §3.4 Proposition 3.8, p. 8, https://math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Binder.pdf . Checked multiplicative invariance of dx/|x| on nonzero real numbers; on positive reals this is dx/x. The normalization below is explicitly the pushforward of Lebesgue measure under exp.
 - Carnegie Mellon University, *Lecture Notes on Measure Theory*, 2022–23, Theorems 9.2 and 9.5 (Tonelli and layer cake), p. 18, https://www.math.cmu.edu/~gautam/sj/teaching/2022-23/720-measure/pdfs/measure-tablet.pdf . Checked hypotheses of nonnegative product-measurable integrands and the nonnegative layer formula. Here all measures involved are sigma-finite and the profile products integrable by boundedness on a finite period.
 Baseline files untouched.
 
