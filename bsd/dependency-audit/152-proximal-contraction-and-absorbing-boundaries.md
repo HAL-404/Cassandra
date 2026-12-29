@@ -47,7 +47,7 @@ Alternative classical proof: with finite nonterminals and complete closed invari
 
 ## 4. Exact finite controls
 
-Python standard library only. Two-label model L=λ|x1−x2|/2; this is the swap word cost times 2λ. With equal two-atom law, objective uses the mean of inputs, and minimizing in mean/difference coordinates soft-thresholds difference coordinate at λ. Rational comparison for the D contraction: 4D_out²≤A+B+2sqrt(AB); if z=4D_out²−A−B>0 compare z²≤4AB, avoiding floating square roots. For Q, grid entries multiples of 1/4 with row sum≤1; positive determinant of I−Q identifies the 180 transient cases here (inverse nonnegative). Exact rational recurrence checks include survival, fundamental matrix identity, sharp residual bound and uniform per-step perturbations. Counters count cases, not individual assertions. No cryptographic targets or nonstandard category simulation.
+Python standard library only. Two-label model L=λ|x1−x2|/2; this is the swap word cost times λ. With equal two-atom law, objective uses the mean of inputs, and minimizing in mean/difference coordinates soft-thresholds difference coordinate at λ. Rational comparison for the D contraction: 4D_out²≤A+B+2sqrt(AB); if z=4D_out²−A−B>0 compare z²≤4AB, avoiding floating square roots. For Q, grid entries multiples of 1/4 with row sum≤1; positive determinant of I−Q identifies the 180 transient cases here (inverse nonnegative). Exact rational recurrence checks include survival, fundamental matrix identity, sharp residual bound and uniform per-step perturbations. Counters count cases, not individual assertions. No cryptographic targets or nonstandard category simulation.
 
 ```python
 from fractions import Fraction as F
